@@ -7,6 +7,6 @@ Here is a fundamental business case to understand that project will do.
 2. Then user will download an android application.
 3. User will the install that application in android device.
 4. That device will be visible in user's web account.
-5. He can track the location of that device.
+5. She can track the location of that device.
 
 In future more functionality can be added to this project. We can add more controls to control the device remotely.
